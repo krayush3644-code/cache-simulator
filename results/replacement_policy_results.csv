@@ -1,0 +1,3 @@
+policy,hits,misses,hit_rate,miss_rate
+FIFO,1818,18182,9.09,90.91
+LRU,3636,16364,18.18,81.82

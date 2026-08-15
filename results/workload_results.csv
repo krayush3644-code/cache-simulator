@@ -1,0 +1,6 @@
+workload,hits,misses,hit_rate,miss_rate
+Sequential,15000,5000,75.0,25.0
+Temporal,19992,8,99.96,0.04
+Strided,0,20000,0.0,100.0
+Random,15,19985,0.07,99.92
+Conflict,0,20000,0.0,100.0
